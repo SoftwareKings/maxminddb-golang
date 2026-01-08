@@ -1,10 +1,10 @@
 module github.com/oschwald/maxminddb-golang/v2
 
-go 1.23.0
+go 1.24.0
 
 require (
 	github.com/stretchr/testify v1.10.0
-	golang.org/x/sys v0.32.0
+	golang.org/x/sys v0.40.0
 )
 
 require (
